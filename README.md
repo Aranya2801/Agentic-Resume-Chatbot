@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/images/banner.svg" alt="Agentic Resume Chatbot" width="100%"/>
+<img src="banner.svg" alt="Agentic Resume Chatbot" width="100%"/>
 
 <br/>
 
