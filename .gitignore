@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+*.pyc
+
+# Environment
+.env
+.env.local
+
+# Data (sensitive — use own resume)
+data/vector_store/
+data/conversations/
+logs/
+
+# Keep example resume
+!data/resume/my_resume.json
+
+# Model artifacts
+*.pth
+*.onnx
+*.bin
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Coverage
+.coverage
+htmlcov/
+coverage.xml
+.pytest_cache/

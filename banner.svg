@@ -1,0 +1,151 @@
+<svg viewBox="0 0 900 220" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI',Arial,sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#0D1117"/>
+      <stop offset="45%"  stop-color="#161B22"/>
+      <stop offset="100%" stop-color="#6E40C9"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#58A6FF"/>
+      <stop offset="100%" stop-color="#BC8CFF"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softglow">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="220" fill="url(#bg)" rx="14"/>
+
+  <!-- Grid lines -->
+  <g stroke="#21262D" stroke-width="1" opacity="0.6">
+    <line x1="0" y1="40"  x2="900" y2="40"/>
+    <line x1="0" y1="80"  x2="900" y2="80"/>
+    <line x1="0" y1="120" x2="900" y2="120"/>
+    <line x1="0" y1="160" x2="900" y2="160"/>
+    <line x1="0" y1="200" x2="900" y2="200"/>
+    <line x1="150" y1="0" x2="150" y2="220"/>
+    <line x1="300" y1="0" x2="300" y2="220"/>
+    <line x1="600" y1="0" x2="600" y2="220"/>
+    <line x1="750" y1="0" x2="750" y2="220"/>
+  </g>
+
+  <!-- Neural network nodes (left side) -->
+  <g filter="url(#glow)" opacity="0.9">
+    <!-- Input layer -->
+    <circle cx="60" cy="60"  r="8" fill="#58A6FF"><animate attributeName="r" values="8;10;8" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="60" cy="110" r="8" fill="#58A6FF"><animate attributeName="r" values="8;10;8" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="60" cy="160" r="8" fill="#58A6FF"><animate attributeName="r" values="8;10;8" dur="1.8s" repeatCount="indefinite"/></circle>
+
+    <!-- Hidden layer 1 -->
+    <circle cx="120" cy="80"  r="8" fill="#BC8CFF"><animate attributeName="r" values="8;11;8" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="120" cy="130" r="8" fill="#BC8CFF"><animate attributeName="r" values="8;11;8" dur="1.9s" repeatCount="indefinite"/></circle>
+
+    <!-- Output node -->
+    <circle cx="175" cy="110" r="10" fill="none" stroke="url(#accent)" stroke-width="2" filter="url(#softglow)">
+      <animate attributeName="r" values="10;13;10" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="175" cy="110" r="5" fill="url(#accent)"/>
+
+    <!-- Connections -->
+    <g stroke="#21262D" stroke-width="1" opacity="0.5">
+      <line x1="68" y1="60"  x2="112" y2="80"/>
+      <line x1="68" y1="60"  x2="112" y2="130"/>
+      <line x1="68" y1="110" x2="112" y2="80"/>
+      <line x1="68" y1="110" x2="112" y2="130"/>
+      <line x1="68" y1="160" x2="112" y2="80"/>
+      <line x1="68" y1="160" x2="112" y2="130"/>
+      <line x1="128" y1="80"  x2="165" y2="110"/>
+      <line x1="128" y1="130" x2="165" y2="110"/>
+    </g>
+
+    <!-- Animated signal pulses -->
+    <circle cx="60" cy="60" r="3" fill="#58A6FF" opacity="0.8">
+      <animate attributeName="cx" values="60;120;175" dur="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="60;80;110"  dur="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.5;0" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="60" cy="160" r="3" fill="#BC8CFF" opacity="0.8">
+      <animate attributeName="cx" values="60;120;175" dur="1.8s" repeatCount="indefinite" begin="0.4s"/>
+      <animate attributeName="cy" values="160;130;110" dur="1.8s" repeatCount="indefinite" begin="0.4s"/>
+      <animate attributeName="opacity" values="1;0.5;0" dur="1.8s" repeatCount="indefinite" begin="0.4s"/>
+    </circle>
+  </g>
+
+  <!-- Main title -->
+  <text x="210" y="72" font-size="30" font-weight="800" fill="url(#accent)" filter="url(#glow)" letter-spacing="-1">
+    🤖 Agentic Resume Chatbot
+  </text>
+
+  <!-- Subtitle -->
+  <text x="212" y="100" font-size="13" fill="#8B949E" letter-spacing="0.5">
+    LangGraph · LangChain · RAG · Multi-Tool Agents · Real-Time Streaming · FastAPI
+  </text>
+
+  <!-- Typing animation bar -->
+  <rect x="212" y="112" width="480" height="2" fill="#21262D" rx="1"/>
+  <rect x="212" y="112" width="0" height="2" fill="url(#accent)" rx="1">
+    <animate attributeName="width" values="0;480;480;0" keyTimes="0;0.6;0.8;1" dur="4s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Badges -->
+  <g transform="translate(212,128)">
+    <rect x="0"   y="0" width="96"  height="22" rx="4" fill="#1F6FEB"/>
+    <text x="48"  y="15" text-anchor="middle" font-size="11" fill="white" font-weight="600">🦜 LangChain</text>
+
+    <rect x="104" y="0" width="96"  height="22" rx="4" fill="#6E40C9"/>
+    <text x="152" y="15" text-anchor="middle" font-size="11" fill="white" font-weight="600">🕸️ LangGraph</text>
+
+    <rect x="208" y="0" width="96"  height="22" rx="4" fill="#1F6FEB" fill-opacity="0.6"/>
+    <text x="256" y="15" text-anchor="middle" font-size="11" fill="white" font-weight="600">🔍 RAG Pipeline</text>
+
+    <rect x="312" y="0" width="96"  height="22" rx="4" fill="#388BFD" fill-opacity="0.5"/>
+    <text x="360" y="15" text-anchor="middle" font-size="11" fill="white" font-weight="600">⚡ Streaming</text>
+
+    <rect x="416" y="0" width="86"  height="22" rx="4" fill="#3FB950" fill-opacity="0.6"/>
+    <text x="459" y="15" text-anchor="middle" font-size="11" fill="white" font-weight="600">📜 MIT License</text>
+  </g>
+
+  <!-- Chat bubbles (right side) -->
+  <g transform="translate(720,30)">
+    <!-- User bubble -->
+    <rect x="30" y="0" width="140" height="34" rx="10" fill="#1F6FEB" opacity="0.85"/>
+    <text x="100" y="14" text-anchor="middle" font-size="10" fill="white">👤 Tell me about your skills</text>
+    <text x="100" y="27" text-anchor="middle" font-size="10" fill="white" opacity="0.8">in machine learning</text>
+
+    <!-- Bot bubble -->
+    <rect x="0"  y="50" width="155" height="44" rx="10" fill="#21262D" stroke="#30363D" stroke-width="1"/>
+    <text x="77" y="64" text-anchor="middle" font-size="10" fill="#58A6FF">🤖 Based on my resume,</text>
+    <text x="77" y="77" text-anchor="middle" font-size="10" fill="#8B949E">I have 3+ years in PyTorch,</text>
+    <text x="77" y="88" text-anchor="middle" font-size="10" fill="#8B949E">NLP, and MLOps...</text>
+
+    <!-- Typing indicator -->
+    <rect x="0" y="104" width="55" height="22" rx="10" fill="#21262D" stroke="#30363D" stroke-width="1"/>
+    <circle cx="14" cy="115" r="3" fill="#8B949E">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="27" cy="115" r="3" fill="#8B949E">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.2s" begin="0.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="40" cy="115" r="3" fill="#8B949E">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.2s" begin="0.4s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Tool call indicator -->
+    <rect x="0" y="136" width="170" height="44" rx="6" fill="#0D1117" stroke="#6E40C9" stroke-width="1"/>
+    <text x="8" y="151" font-size="9" fill="#BC8CFF">⚙️ Tool: search_resume_vector_db</text>
+    <text x="8" y="165" font-size="9" fill="#3FB950">✓ Retrieved 3 relevant chunks</text>
+    <text x="8" y="176" font-size="9" fill="#8B949E">Confidence: 0.94</text>
+  </g>
+
+  <!-- Bottom line -->
+  <line x1="210" y1="206" x2="870" y2="206" stroke="#30363D" stroke-width="1"/>
+  <text x="212" y="218" font-size="9" fill="#484F58" letter-spacing="1">
+    BUILT WITH LANGGRAPH AGENTS  ·  OPENAI GPT-4o  ·  FAISS VECTOR STORE  ·  FASTAPI  ·  STREAMLIT  ·  2024
+  </text>
+</svg>
