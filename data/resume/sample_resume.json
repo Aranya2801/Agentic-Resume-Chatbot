@@ -1,0 +1,92 @@
+{
+  "name": "Riya Sen",
+  "headline": "Machine learning engineer working on NLP and retrieval systems",
+  "summary": "ML engineer with about five years of industry experience building search, ranking and document understanding systems. Most of my recent work is on retrieval-augmented generation for clinical documents and on making LLM answers verifiable.",
+  "contact": {
+    "email": "riya.sen@example.com",
+    "github": "github.com/riya-sen-example",
+    "location": "Bengaluru, India"
+  },
+  "experience": [
+    {
+      "company": "Lumen Health",
+      "role": "Machine Learning Engineer",
+      "start": "2023-02",
+      "end": "Present",
+      "location": "Bengaluru",
+      "highlights": [
+        "Built a retrieval-augmented QA service over 1.2M discharge summaries, used daily by about 300 clinicians",
+        "Cut hallucinated medication names by 41% by adding a citation check before answers are shown",
+        "Moved embedding inference from CPU to a batched GPU worker, bringing p95 latency from 1.8s to 420ms",
+        "Mentored two junior engineers and ran the team's weekly paper reading group"
+      ],
+      "tech": ["Python", "PyTorch", "Hugging Face", "FastAPI", "PostgreSQL", "Docker", "Kubernetes", "AWS"]
+    },
+    {
+      "company": "Quillpad Analytics",
+      "role": "Data Scientist",
+      "start": "2021-07",
+      "end": "2023-01",
+      "location": "Pune",
+      "highlights": [
+        "Trained a gradient-boosted churn model for a telecom client that lifted retention campaign ROI by 18%",
+        "Built the company's first A/B testing dashboard in Streamlit, replacing a weekly Excel report",
+        "Wrote Airflow pipelines that ingest about 40GB of call-centre logs per day"
+      ],
+      "tech": ["Python", "XGBoost", "pandas", "SQL", "Airflow", "Streamlit", "Spark"]
+    },
+    {
+      "company": "Indian Statistical Institute",
+      "role": "Research Intern",
+      "start": "2021-01",
+      "end": "2021-08",
+      "location": "Kolkata (remote)",
+      "highlights": [
+        "Studied code-mixed Bengali-English sentiment classification under Prof. A. Mitra",
+        "Fine-tuned multilingual BERT and reached 0.81 macro-F1 on a 12k tweet dataset, up from 0.72 with the lexicon baseline"
+      ],
+      "tech": ["Python", "PyTorch", "Hugging Face"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Jadavpur University",
+      "degree": "B.E. in Computer Science and Engineering",
+      "start": "2017",
+      "end": "2021",
+      "grade": "CGPA 8.9/10",
+      "notes": ["Thesis: weak supervision for low-resource NER", "Teaching assistant for Data Structures (2020)"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "PaperTrail",
+      "description": "Open-source tool that answers questions over a folder of PDFs and highlights the exact sentence each claim came from.",
+      "tech": ["Python", "LangChain", "FAISS", "React"],
+      "link": "github.com/riya-sen-example/papertrail",
+      "highlights": ["About 900 GitHub stars", "Featured in a PyData Bengaluru talk in 2024"]
+    },
+    {
+      "name": "Bangla-NER",
+      "description": "Named entity recognition for Bengali news text trained with weak supervision from Wikipedia links.",
+      "tech": ["Python", "spaCy", "PyTorch"],
+      "highlights": ["Released a 25k sentence silver-standard dataset"]
+    },
+    {
+      "name": "Shift Planner",
+      "description": "Constraint solver that builds nurse shift rosters for a 120 bed hospital, written as a weekend side project.",
+      "tech": ["Python", "OR-Tools", "Flask"]
+    }
+  ],
+  "skills": {
+    "languages": ["Python", "SQL", "JavaScript", "C++"],
+    "ml_frameworks": ["PyTorch", "Hugging Face", "scikit-learn", "XGBoost", "spaCy", "LangChain"],
+    "data": ["pandas", "Spark", "Airflow", "PostgreSQL"],
+    "infra": ["Docker", "Kubernetes", "AWS", "FastAPI", "Git"]
+  },
+  "achievements": [
+    "Second place, Smart India Hackathon 2020 (healthcare track)",
+    "Paper on code-mixed sentiment accepted at the ICON 2021 student workshop",
+    "AWS Certified Machine Learning - Specialty (2023)"
+  ]
+}
