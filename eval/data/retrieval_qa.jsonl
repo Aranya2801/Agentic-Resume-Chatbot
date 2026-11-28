@@ -1,0 +1,48 @@
+{"id": 1, "q": "Where did you go to college?", "spans": ["Jadavpur University"], "type": "paraphrase"}
+{"id": 2, "q": "What was your CGPA?", "spans": ["CGPA 8.9/10"], "type": "lexical"}
+{"id": 3, "q": "What was your undergraduate thesis about?", "spans": ["weak supervision for low-resource NER"], "type": "lexical"}
+{"id": 4, "q": "Were you ever a TA?", "spans": ["Teaching assistant for Data Structures"], "type": "paraphrase"}
+{"id": 5, "q": "Where do you work right now?", "spans": ["Machine Learning Engineer at Lumen Health"], "type": "paraphrase"}
+{"id": 6, "q": "How many clinicians use the QA service?", "spans": ["used daily by about 300 clinicians"], "type": "lexical"}
+{"id": 7, "q": "How did you make the answers safer for doctors?", "spans": ["Cut hallucinated medication names by 41%"], "type": "paraphrase"}
+{"id": 8, "q": "What was the p95 latency improvement?", "spans": ["p95 latency from 1.8s to 420ms"], "type": "lexical"}
+{"id": 9, "q": "Have you mentored anyone?", "spans": ["Mentored two junior engineers"], "type": "lexical"}
+{"id": 10, "q": "Do you organise any reading group?", "spans": ["paper reading group"], "type": "lexical"}
+{"id": 11, "q": "What did you build for the telecom client?", "spans": ["gradient-boosted churn model"], "type": "lexical"}
+{"id": 12, "q": "How much did the retention campaign improve?", "spans": ["retention campaign ROI by 18%"], "type": "lexical"}
+{"id": 13, "q": "What replaced the weekly Excel report?", "spans": ["A/B testing dashboard in Streamlit"], "type": "lexical"}
+{"id": 14, "q": "How much data do your ETL jobs process?", "spans": ["40GB of call-centre logs per day"], "type": "paraphrase"}
+{"id": 15, "q": "Who supervised your research internship?", "spans": ["Prof. A. Mitra"], "type": "paraphrase"}
+{"id": 16, "q": "What F1 did you get on code-mixed sentiment?", "spans": ["0.81 macro-F1"], "type": "lexical"}
+{"id": 17, "q": "What did the lexicon baseline score?", "spans": ["0.72 with the lexicon baseline"], "type": "lexical"}
+{"id": 18, "q": "Which multilingual model did you fine-tune?", "spans": ["multilingual BERT"], "type": "lexical"}
+{"id": 19, "q": "What does PaperTrail do?", "spans": ["answers questions over a folder of PDFs"], "type": "lexical"}
+{"id": 20, "q": "How popular is your open-source tool?", "spans": ["About 900 GitHub stars"], "type": "paraphrase"}
+{"id": 21, "q": "Have you spoken at any conferences or meetups?", "spans": ["PyData Bengaluru talk"], "type": "paraphrase"}
+{"id": 22, "q": "Tell me about your Bengali NLP project", "spans": ["Named entity recognition for Bengali news text"], "type": "lexical"}
+{"id": 23, "q": "How big is the dataset you released?", "spans": ["25k sentence silver-standard dataset"], "type": "lexical"}
+{"id": 24, "q": "What is the Shift Planner?", "spans": ["nurse shift rosters for a 120 bed hospital"], "type": "lexical"}
+{"id": 25, "q": "Which solver did you use for the rostering side project?", "spans": ["OR-Tools"], "type": "paraphrase"}
+{"id": 26, "q": "Which programming languages do you know?", "spans": ["Python, SQL, JavaScript, C++"], "type": "lexical"}
+{"id": 27, "q": "Do you have cloud experience?", "spans": ["AWS"], "type": "paraphrase"}
+{"id": 28, "q": "What ML libraries are you comfortable with?", "spans": ["PyTorch, Hugging Face, scikit-learn"], "type": "paraphrase"}
+{"id": 29, "q": "Did you win any hackathons?", "spans": ["Smart India Hackathon 2020"], "type": "lexical"}
+{"id": 30, "q": "Do you have any publications?", "spans": ["ICON 2021 student workshop"], "type": "paraphrase"}
+{"id": 31, "q": "Are you certified in anything?", "spans": ["AWS Certified Machine Learning - Specialty"], "type": "paraphrase"}
+{"id": 32, "q": "How can I reach you?", "spans": ["riya.sen@example.com"], "type": "paraphrase"}
+{"id": 33, "q": "Which city are you in?", "spans": ["Bengaluru, India"], "type": "paraphrase"}
+{"id": 34, "q": "Give me a quick intro about yourself", "spans": ["about five years of industry experience"], "type": "paraphrase"}
+{"id": 35, "q": "What are you focused on these days?", "spans": ["making LLM answers verifiable"], "type": "paraphrase"}
+{"id": 36, "q": "Where did you work before Lumen?", "spans": ["Data Scientist at Quillpad Analytics"], "type": "paraphrase"}
+{"id": 37, "q": "Which workflow scheduler have you used for pipelines?", "spans": ["Airflow pipelines", "Data: pandas, Spark, Airflow"], "type": "paraphrase"}
+{"id": 38, "q": "What database did you use at Lumen Health?", "spans": ["FastAPI, PostgreSQL"], "type": "lexical"}
+{"id": 39, "q": "Have you worked with big data tools?", "spans": ["Airflow, Streamlit, Spark", "Data: pandas, Spark, Airflow"], "type": "paraphrase"}
+{"id": 40, "q": "What did you study?", "spans": ["B.E. in Computer Science and Engineering"], "type": "paraphrase"}
+{"id": 41, "q": "How many discharge summaries does the QA system cover?", "spans": ["1.2M discharge summaries"], "type": "lexical"}
+{"id": 42, "q": "Have you ever done remote work?", "spans": ["Kolkata (remote)"], "type": "lexical"}
+{"id": 43, "q": "What frontend framework did you use in PaperTrail?", "spans": ["LangChain, FAISS, React"], "type": "lexical"}
+{"id": 44, "q": "What GPU work have you done?", "spans": ["batched GPU worker"], "type": "lexical"}
+{"id": 45, "q": "What was your job in Pune?", "spans": ["Data Scientist at Quillpad Analytics"], "type": "paraphrase"}
+{"id": 46, "q": "Do you know Kubernetes?", "spans": ["Docker, Kubernetes"], "type": "lexical"}
+{"id": 47, "q": "When did you graduate?", "spans": ["2017 to 2021"], "type": "paraphrase"}
+{"id": 48, "q": "What is your GitHub?", "spans": ["github.com/riya-sen-example"], "type": "lexical"}

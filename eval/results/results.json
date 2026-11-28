@@ -1,0 +1,953 @@
+{
+  "retrieval": [
+    {
+      "chunking": "section (ours)",
+      "retriever": "bm25",
+      "route": false,
+      "dev": {
+        "hit@1": 0.6666666666666666,
+        "hit@3": 0.75,
+        "mrr@10": 0.7409722222222223,
+        "ctx_words@3": 168.33333333333334,
+        "n": 24
+      },
+      "test": {
+        "hit@1": 0.625,
+        "hit@3": 0.8333333333333334,
+        "mrr@10": 0.7298611111111111,
+        "ctx_words@3": 171.04166666666666,
+        "n": 24
+      },
+      "lexical": {
+        "hit@1": 0.8,
+        "hit@3": 1.0,
+        "mrr@10": 0.9,
+        "ctx_words@3": 165.73333333333332,
+        "n": 15
+      },
+      "paraphrase": {
+        "hit@1": 0.3333333333333333,
+        "hit@3": 0.5555555555555556,
+        "mrr@10": 0.4462962962962963,
+        "ctx_words@3": 179.88888888888889,
+        "n": 9
+      }
+    },
+    {
+      "chunking": "section (ours)",
+      "retriever": "bm25",
+      "route": true,
+      "dev": {
+        "hit@1": 0.8333333333333334,
+        "hit@3": 0.875,
+        "mrr@10": 0.8659722222222223,
+        "ctx_words@3": 168.83333333333334,
+        "n": 24
+      },
+      "test": {
+        "hit@1": 0.8333333333333334,
+        "hit@3": 0.9166666666666666,
+        "mrr@10": 0.884375,
+        "ctx_words@3": 167.45833333333334,
+        "n": 24
+      },
+      "lexical": {
+        "hit@1": 0.9333333333333333,
+        "hit@3": 1.0,
+        "mrr@10": 0.9666666666666667,
+        "ctx_words@3": 167,
+        "n": 15
+      },
+      "paraphrase": {
+        "hit@1": 0.6666666666666666,
+        "hit@3": 0.7777777777777778,
+        "mrr@10": 0.7472222222222222,
+        "ctx_words@3": 168.22222222222223,
+        "n": 9
+      }
+    },
+    {
+      "chunking": "section (ours)",
+      "retriever": "tfidf",
+      "route": false,
+      "dev": {
+        "hit@1": 0.6666666666666666,
+        "hit@3": 0.8333333333333334,
+        "mrr@10": 0.7543320105820106,
+        "ctx_words@3": 153.54166666666666,
+        "n": 24
+      },
+      "test": {
+        "hit@1": 0.5833333333333334,
+        "hit@3": 0.7916666666666666,
+        "mrr@10": 0.701140873015873,
+        "ctx_words@3": 147.54166666666666,
+        "n": 24
+      },
+      "lexical": {
+        "hit@1": 0.8666666666666667,
+        "hit@3": 1.0,
+        "mrr@10": 0.9333333333333333,
+        "ctx_words@3": 147.2,
+        "n": 15
+      },
+      "paraphrase": {
+        "hit@1": 0.1111111111111111,
+        "hit@3": 0.4444444444444444,
+        "mrr@10": 0.3141534391534392,
+        "ctx_words@3": 148.11111111111111,
+        "n": 9
+      }
+    },
+    {
+      "chunking": "section (ours)",
+      "retriever": "tfidf",
+      "route": true,
+      "dev": {
+        "hit@1": 0.7916666666666666,
+        "hit@3": 0.8333333333333334,
+        "mrr@10": 0.8307208994708994,
+        "ctx_words@3": 164.04166666666666,
+        "n": 24
+      },
+      "test": {
+        "hit@1": 0.8333333333333334,
+        "hit@3": 0.9166666666666666,
+        "mrr@10": 0.8861607142857143,
+        "ctx_words@3": 153.16666666666666,
+        "n": 24
+      },
+      "lexical": {
+        "hit@1": 0.9333333333333333,
+        "hit@3": 1.0,
+        "mrr@10": 0.9666666666666667,
+        "ctx_words@3": 154.46666666666667,
+        "n": 15
+      },
+      "paraphrase": {
+        "hit@1": 0.6666666666666666,
+        "hit@3": 0.7777777777777778,
+        "mrr@10": 0.751984126984127,
+        "ctx_words@3": 151,
+        "n": 9
+      }
+    },
+    {
+      "chunking": "section (ours)",
+      "retriever": "hybrid",
+      "route": false,
+      "dev": {
+        "hit@1": 0.6666666666666666,
+        "hit@3": 0.8333333333333334,
+        "mrr@10": 0.7543320105820106,
+        "ctx_words@3": 154.375,
+        "n": 24
+      },
+      "test": {
+        "hit@1": 0.5833333333333334,
+        "hit@3": 0.7916666666666666,
+        "mrr@10": 0.701140873015873,
+        "ctx_words@3": 147.66666666666666,
+        "n": 24
+      },
+      "lexical": {
+        "hit@1": 0.8,
+        "hit@3": 1.0,
+        "mrr@10": 0.9,
+        "ctx_words@3": 147.4,
+        "n": 15
+      },
+      "paraphrase": {
+        "hit@1": 0.2222222222222222,
+        "hit@3": 0.4444444444444444,
+        "mrr@10": 0.3697089947089947,
+        "ctx_words@3": 148.11111111111111,
+        "n": 9
+      }
+    },
+    {
+      "chunking": "section (ours)",
+      "retriever": "hybrid",
+      "route": true,
+      "dev": {
+        "hit@1": 0.7916666666666666,
+        "hit@3": 0.8333333333333334,
+        "mrr@10": 0.8307208994708994,
+        "ctx_words@3": 163.91666666666666,
+        "n": 24
+      },
+      "test": {
+        "hit@1": 0.8333333333333334,
+        "hit@3": 0.9166666666666666,
+        "mrr@10": 0.8861607142857143,
+        "ctx_words@3": 153.16666666666666,
+        "n": 24
+      },
+      "lexical": {
+        "hit@1": 0.9333333333333333,
+        "hit@3": 1.0,
+        "mrr@10": 0.9666666666666667,
+        "ctx_words@3": 154.46666666666667,
+        "n": 15
+      },
+      "paraphrase": {
+        "hit@1": 0.6666666666666666,
+        "hit@3": 0.7777777777777778,
+        "mrr@10": 0.751984126984127,
+        "ctx_words@3": 151,
+        "n": 9
+      }
+    },
+    {
+      "chunking": "heading (pdf-like)",
+      "retriever": "bm25",
+      "route": false,
+      "dev": {
+        "hit@1": 0.625,
+        "hit@3": 0.8333333333333334,
+        "mrr@10": 0.7506944444444444,
+        "ctx_words@3": 223.79166666666666,
+        "n": 24
+      },
+      "test": {
+        "hit@1": 0.5833333333333334,
+        "hit@3": 0.875,
+        "mrr@10": 0.730952380952381,
+        "ctx_words@3": 212.375,
+        "n": 24
+      },
+      "lexical": {
+        "hit@1": 0.8,
+        "hit@3": 1.0,
+        "mrr@10": 0.8777777777777778,
+        "ctx_words@3": 207.33333333333334,
+        "n": 15
+      },
+      "paraphrase": {
+        "hit@1": 0.2222222222222222,
+        "hit@3": 0.6666666666666666,
+        "mrr@10": 0.4862433862433863,
+        "ctx_words@3": 220.77777777777777,
+        "n": 9
+      }
+    },
+    {
+      "chunking": "heading (pdf-like)",
+      "retriever": "bm25",
+      "route": true,
+      "dev": {
+        "hit@1": 0.7916666666666666,
+        "hit@3": 0.9583333333333334,
+        "mrr@10": 0.8784722222222222,
+        "ctx_words@3": 213.83333333333334,
+        "n": 24
+      },
+      "test": {
+        "hit@1": 0.875,
+        "hit@3": 0.9166666666666666,
+        "mrr@10": 0.9101190476190476,
+        "ctx_words@3": 205.45833333333334,
+        "n": 24
+      },
+      "lexical": {
+        "hit@1": 0.9333333333333333,
+        "hit@3": 1.0,
+        "mrr@10": 0.9666666666666667,
+        "ctx_words@3": 207.33333333333334,
+        "n": 15
+      },
+      "paraphrase": {
+        "hit@1": 0.7777777777777778,
+        "hit@3": 0.7777777777777778,
+        "mrr@10": 0.8158730158730159,
+        "ctx_words@3": 202.33333333333334,
+        "n": 9
+      }
+    },
+    {
+      "chunking": "heading (pdf-like)",
+      "retriever": "tfidf",
+      "route": false,
+      "dev": {
+        "hit@1": 0.6666666666666666,
+        "hit@3": 0.875,
+        "mrr@10": 0.7840277777777778,
+        "ctx_words@3": 289.8333333333333,
+        "n": 24
+      },
+      "test": {
+        "hit@1": 0.5833333333333334,
+        "hit@3": 0.8333333333333334,
+        "mrr@10": 0.7395833333333334,
+        "ctx_words@3": 281.5416666666667,
+        "n": 24
+      },
+      "lexical": {
+        "hit@1": 0.8,
+        "hit@3": 1.0,
+        "mrr@10": 0.9,
+        "ctx_words@3": 286.6,
+        "n": 15
+      },
+      "paraphrase": {
+        "hit@1": 0.2222222222222222,
+        "hit@3": 0.5555555555555556,
+        "mrr@10": 0.4722222222222222,
+        "ctx_words@3": 273.1111111111111,
+        "n": 9
+      }
+    },
+    {
+      "chunking": "heading (pdf-like)",
+      "retriever": "tfidf",
+      "route": true,
+      "dev": {
+        "hit@1": 0.7916666666666666,
+        "hit@3": 0.9166666666666666,
+        "mrr@10": 0.8638888888888889,
+        "ctx_words@3": 296.5833333333333,
+        "n": 24
+      },
+      "test": {
+        "hit@1": 0.875,
+        "hit@3": 0.9166666666666666,
+        "mrr@10": 0.9131944444444445,
+        "ctx_words@3": 278.5416666666667,
+        "n": 24
+      },
+      "lexical": {
+        "hit@1": 0.9333333333333333,
+        "hit@3": 1.0,
+        "mrr@10": 0.9666666666666667,
+        "ctx_words@3": 286.6,
+        "n": 15
+      },
+      "paraphrase": {
+        "hit@1": 0.7777777777777778,
+        "hit@3": 0.7777777777777778,
+        "mrr@10": 0.8240740740740741,
+        "ctx_words@3": 265.1111111111111,
+        "n": 9
+      }
+    },
+    {
+      "chunking": "heading (pdf-like)",
+      "retriever": "hybrid",
+      "route": false,
+      "dev": {
+        "hit@1": 0.625,
+        "hit@3": 0.8333333333333334,
+        "mrr@10": 0.7576388888888889,
+        "ctx_words@3": 283.1666666666667,
+        "n": 24
+      },
+      "test": {
+        "hit@1": 0.625,
+        "hit@3": 0.8333333333333334,
+        "mrr@10": 0.7465277777777778,
+        "ctx_words@3": 280.4166666666667,
+        "n": 24
+      },
+      "lexical": {
+        "hit@1": 0.8,
+        "hit@3": 1.0,
+        "mrr@10": 0.8777777777777778,
+        "ctx_words@3": 285.4,
+        "n": 15
+      },
+      "paraphrase": {
+        "hit@1": 0.3333333333333333,
+        "hit@3": 0.5555555555555556,
+        "mrr@10": 0.5277777777777778,
+        "ctx_words@3": 272.1111111111111,
+        "n": 9
+      }
+    },
+    {
+      "chunking": "heading (pdf-like)",
+      "retriever": "hybrid",
+      "route": true,
+      "dev": {
+        "hit@1": 0.75,
+        "hit@3": 0.9166666666666666,
+        "mrr@10": 0.8430555555555556,
+        "ctx_words@3": 296.5833333333333,
+        "n": 24
+      },
+      "test": {
+        "hit@1": 0.875,
+        "hit@3": 0.9166666666666666,
+        "mrr@10": 0.9131944444444445,
+        "ctx_words@3": 277.4166666666667,
+        "n": 24
+      },
+      "lexical": {
+        "hit@1": 0.9333333333333333,
+        "hit@3": 1.0,
+        "mrr@10": 0.9666666666666667,
+        "ctx_words@3": 285.4,
+        "n": 15
+      },
+      "paraphrase": {
+        "hit@1": 0.7777777777777778,
+        "hit@3": 0.7777777777777778,
+        "mrr@10": 0.8240740740740741,
+        "ctx_words@3": 264.1111111111111,
+        "n": 9
+      }
+    },
+    {
+      "chunking": "window 60/15",
+      "retriever": "bm25",
+      "route": false,
+      "dev": {
+        "hit@1": 0.7083333333333334,
+        "hit@3": 0.8333333333333334,
+        "mrr@10": 0.7795138888888888,
+        "ctx_words@3": 178.45833333333334,
+        "n": 24
+      },
+      "test": {
+        "hit@1": 0.3333333333333333,
+        "hit@3": 0.875,
+        "mrr@10": 0.5983796296296297,
+        "ctx_words@3": 178.45833333333334,
+        "n": 24
+      },
+      "lexical": {
+        "hit@1": 0.4,
+        "hit@3": 1.0,
+        "mrr@10": 0.6888888888888889,
+        "ctx_words@3": 177.53333333333333,
+        "n": 15
+      },
+      "paraphrase": {
+        "hit@1": 0.2222222222222222,
+        "hit@3": 0.6666666666666666,
+        "mrr@10": 0.44753086419753085,
+        "ctx_words@3": 180,
+        "n": 9
+      }
+    },
+    {
+      "chunking": "window 60/15",
+      "retriever": "tfidf",
+      "route": false,
+      "dev": {
+        "hit@1": 0.7083333333333334,
+        "hit@3": 0.7916666666666666,
+        "mrr@10": 0.779861111111111,
+        "ctx_words@3": 172.29166666666666,
+        "n": 24
+      },
+      "test": {
+        "hit@1": 0.5,
+        "hit@3": 0.7083333333333334,
+        "mrr@10": 0.6439814814814815,
+        "ctx_words@3": 173.83333333333334,
+        "n": 24
+      },
+      "lexical": {
+        "hit@1": 0.7333333333333333,
+        "hit@3": 0.9333333333333333,
+        "mrr@10": 0.8416666666666667,
+        "ctx_words@3": 172.6,
+        "n": 15
+      },
+      "paraphrase": {
+        "hit@1": 0.1111111111111111,
+        "hit@3": 0.3333333333333333,
+        "mrr@10": 0.3145061728395062,
+        "ctx_words@3": 175.88888888888889,
+        "n": 9
+      }
+    },
+    {
+      "chunking": "window 60/15",
+      "retriever": "hybrid",
+      "route": false,
+      "dev": {
+        "hit@1": 0.75,
+        "hit@3": 0.7916666666666666,
+        "mrr@10": 0.8006944444444444,
+        "ctx_words@3": 172.29166666666666,
+        "n": 24
+      },
+      "test": {
+        "hit@1": 0.375,
+        "hit@3": 0.75,
+        "mrr@10": 0.5918981481481481,
+        "ctx_words@3": 173.83333333333334,
+        "n": 24
+      },
+      "lexical": {
+        "hit@1": 0.5333333333333333,
+        "hit@3": 0.9333333333333333,
+        "mrr@10": 0.7416666666666667,
+        "ctx_words@3": 172.6,
+        "n": 15
+      },
+      "paraphrase": {
+        "hit@1": 0.1111111111111111,
+        "hit@3": 0.4444444444444444,
+        "mrr@10": 0.34228395061728395,
+        "ctx_words@3": 175.88888888888889,
+        "n": 9
+      }
+    },
+    {
+      "chunking": "window 120/30",
+      "retriever": "bm25",
+      "route": false,
+      "dev": {
+        "hit@1": 0.7083333333333334,
+        "hit@3": 0.9166666666666666,
+        "mrr@10": 0.8263888888888888,
+        "ctx_words@3": 351.3333333333333,
+        "n": 24
+      },
+      "test": {
+        "hit@1": 0.5833333333333334,
+        "hit@3": 0.875,
+        "mrr@10": 0.751388888888889,
+        "ctx_words@3": 349.1666666666667,
+        "n": 24
+      },
+      "lexical": {
+        "hit@1": 0.7333333333333333,
+        "hit@3": 1.0,
+        "mrr@10": 0.8666666666666667,
+        "ctx_words@3": 349.6,
+        "n": 15
+      },
+      "paraphrase": {
+        "hit@1": 0.3333333333333333,
+        "hit@3": 0.6666666666666666,
+        "mrr@10": 0.5592592592592592,
+        "ctx_words@3": 348.44444444444446,
+        "n": 9
+      }
+    },
+    {
+      "chunking": "window 120/30",
+      "retriever": "tfidf",
+      "route": false,
+      "dev": {
+        "hit@1": 0.7083333333333334,
+        "hit@3": 0.9166666666666666,
+        "mrr@10": 0.8194444444444445,
+        "ctx_words@3": 340.5,
+        "n": 24
+      },
+      "test": {
+        "hit@1": 0.625,
+        "hit@3": 0.8333333333333334,
+        "mrr@10": 0.7506944444444444,
+        "ctx_words@3": 334,
+        "n": 24
+      },
+      "lexical": {
+        "hit@1": 0.8666666666666667,
+        "hit@3": 0.9333333333333333,
+        "mrr@10": 0.9133333333333333,
+        "ctx_words@3": 335.73333333333335,
+        "n": 15
+      },
+      "paraphrase": {
+        "hit@1": 0.2222222222222222,
+        "hit@3": 0.6666666666666666,
+        "mrr@10": 0.47962962962962963,
+        "ctx_words@3": 331.1111111111111,
+        "n": 9
+      }
+    },
+    {
+      "chunking": "window 120/30",
+      "retriever": "hybrid",
+      "route": false,
+      "dev": {
+        "hit@1": 0.625,
+        "hit@3": 0.9166666666666666,
+        "mrr@10": 0.7777777777777778,
+        "ctx_words@3": 340.5,
+        "n": 24
+      },
+      "test": {
+        "hit@1": 0.5416666666666666,
+        "hit@3": 0.8333333333333334,
+        "mrr@10": 0.7090277777777777,
+        "ctx_words@3": 334,
+        "n": 24
+      },
+      "lexical": {
+        "hit@1": 0.7333333333333333,
+        "hit@3": 0.9333333333333333,
+        "mrr@10": 0.8466666666666666,
+        "ctx_words@3": 335.73333333333335,
+        "n": 15
+      },
+      "paraphrase": {
+        "hit@1": 0.2222222222222222,
+        "hit@3": 0.6666666666666666,
+        "mrr@10": 0.47962962962962963,
+        "ctx_words@3": 331.1111111111111,
+        "n": 9
+      }
+    }
+  ],
+  "route_sweep": [
+    {
+      "weight": 0.25,
+      "dev": {
+        "hit@1": 0.7916666666666666,
+        "hit@3": 0.8333333333333334,
+        "mrr@10": 0.8307208994708994,
+        "ctx_words@3": 163.91666666666666,
+        "n": 24
+      },
+      "test": {
+        "hit@1": 0.7916666666666666,
+        "hit@3": 0.875,
+        "mrr@10": 0.8486607142857143,
+        "ctx_words@3": 155.375,
+        "n": 24
+      }
+    },
+    {
+      "weight": 0.5,
+      "dev": {
+        "hit@1": 0.7916666666666666,
+        "hit@3": 0.8333333333333334,
+        "mrr@10": 0.8307208994708994,
+        "ctx_words@3": 163.91666666666666,
+        "n": 24
+      },
+      "test": {
+        "hit@1": 0.7916666666666666,
+        "hit@3": 0.875,
+        "mrr@10": 0.8486607142857143,
+        "ctx_words@3": 155.375,
+        "n": 24
+      }
+    },
+    {
+      "weight": 1.0,
+      "dev": {
+        "hit@1": 0.7916666666666666,
+        "hit@3": 0.8333333333333334,
+        "mrr@10": 0.8307208994708994,
+        "ctx_words@3": 163.91666666666666,
+        "n": 24
+      },
+      "test": {
+        "hit@1": 0.8333333333333334,
+        "hit@3": 0.9166666666666666,
+        "mrr@10": 0.8861607142857143,
+        "ctx_words@3": 153.16666666666666,
+        "n": 24
+      }
+    },
+    {
+      "weight": 1.5,
+      "dev": {
+        "hit@1": 0.7916666666666666,
+        "hit@3": 0.8333333333333334,
+        "mrr@10": 0.8307208994708994,
+        "ctx_words@3": 164.04166666666666,
+        "n": 24
+      },
+      "test": {
+        "hit@1": 0.8333333333333334,
+        "hit@3": 0.9166666666666666,
+        "mrr@10": 0.8861607142857143,
+        "ctx_words@3": 153.16666666666666,
+        "n": 24
+      }
+    },
+    {
+      "weight": 2.0,
+      "dev": {
+        "hit@1": 0.7916666666666666,
+        "hit@3": 0.8333333333333334,
+        "mrr@10": 0.8307208994708994,
+        "ctx_words@3": 164.04166666666666,
+        "n": 24
+      },
+      "test": {
+        "hit@1": 0.8333333333333334,
+        "hit@3": 0.9166666666666666,
+        "mrr@10": 0.8861607142857143,
+        "ctx_words@3": 153.16666666666666,
+        "n": 24
+      }
+    },
+    {
+      "weight": 3.0,
+      "dev": {
+        "hit@1": 0.7916666666666666,
+        "hit@3": 0.8333333333333334,
+        "mrr@10": 0.8307208994708994,
+        "ctx_words@3": 164.04166666666666,
+        "n": 24
+      },
+      "test": {
+        "hit@1": 0.8333333333333334,
+        "hit@3": 0.9166666666666666,
+        "mrr@10": 0.8861607142857143,
+        "ctx_words@3": 153.16666666666666,
+        "n": 24
+      }
+    }
+  ],
+  "grounding": {
+    "modes": {
+      "lexical": {
+        "threshold": 0.4,
+        "dev_f1": 0.7692307692307692,
+        "test": {
+          "precision": 0.8333333333333334,
+          "recall": 0.2777777777777778,
+          "f1": 0.4166666666666667,
+          "accuracy": 0.46153846153846156,
+          "n": 26
+        }
+      },
+      "numeric": {
+        "threshold": 0.3,
+        "dev_f1": 0.25,
+        "test": {
+          "precision": 1.0,
+          "recall": 0.4444444444444444,
+          "f1": 0.6153846153846153,
+          "accuracy": 0.6153846153846154,
+          "n": 26
+        }
+      },
+      "lexical+numeric": {
+        "threshold": 0.4,
+        "dev_f1": 0.8571428571428571,
+        "test": {
+          "precision": 0.9285714285714286,
+          "recall": 0.7222222222222222,
+          "f1": 0.8125000000000001,
+          "accuracy": 0.7692307692307693,
+          "n": 26
+        }
+      },
+      "lexical+numeric+entity": {
+        "threshold": 0.3,
+        "dev_f1": 0.7999999999999999,
+        "test": {
+          "precision": 1.0,
+          "recall": 0.9444444444444444,
+          "f1": 0.9714285714285714,
+          "accuracy": 0.9615384615384616,
+          "n": 26
+        }
+      }
+    },
+    "sweep": [
+      {
+        "threshold": 0.3,
+        "dev_f1": 0.7999999999999999
+      },
+      {
+        "threshold": 0.35,
+        "dev_f1": 0.7999999999999999
+      },
+      {
+        "threshold": 0.4,
+        "dev_f1": 0.7999999999999999
+      },
+      {
+        "threshold": 0.45,
+        "dev_f1": 0.7999999999999999
+      },
+      {
+        "threshold": 0.5,
+        "dev_f1": 0.7999999999999999
+      },
+      {
+        "threshold": 0.55,
+        "dev_f1": 0.75
+      },
+      {
+        "threshold": 0.6,
+        "dev_f1": 0.7058823529411764
+      },
+      {
+        "threshold": 0.65,
+        "dev_f1": 0.7058823529411764
+      },
+      {
+        "threshold": 0.7,
+        "dev_f1": 0.6666666666666665
+      },
+      {
+        "threshold": 0.75,
+        "dev_f1": 0.7368421052631579
+      },
+      {
+        "threshold": 0.8,
+        "dev_f1": 0.5833333333333334
+      },
+      {
+        "threshold": 0.85,
+        "dev_f1": 0.5833333333333334
+      }
+    ],
+    "by_kind": {
+      "close_paraphrase": {
+        "n": 21,
+        "correct": 21,
+        "label": 1
+      },
+      "number_swap": {
+        "n": 8,
+        "correct": 8,
+        "label": 0
+      },
+      "fabricated": {
+        "n": 7,
+        "correct": 7,
+        "label": 0
+      },
+      "entity_swap": {
+        "n": 8,
+        "correct": 7,
+        "label": 0
+      },
+      "verbatim": {
+        "n": 1,
+        "correct": 1,
+        "label": 1
+      },
+      "loose_paraphrase": {
+        "n": 5,
+        "correct": 3,
+        "label": 1
+      },
+      "overclaim": {
+        "n": 2,
+        "correct": 1,
+        "label": 0
+      }
+    },
+    "errors": [
+      {
+        "id": 12,
+        "claim": "I trained a deep neural churn model for a banking client which lifted retention ROI by 18%.",
+        "label": 0,
+        "kind": "entity_swap",
+        "support": 0.73
+      },
+      {
+        "id": 41,
+        "claim": "I won first place at Smart India Hackathon 2020.",
+        "label": 0,
+        "kind": "overclaim",
+        "support": 0.71
+      },
+      {
+        "id": 47,
+        "claim": "On the infrastructure side I have used Docker, Kubernetes and AWS, and I build APIs with FastAPI.",
+        "label": 1,
+        "kind": "loose_paraphrase",
+        "support": 0.44
+      },
+      {
+        "id": 51,
+        "claim": "A big part of the job was making the assistant fast enough for clinicians, which meant getting embeddings onto GPUs.",
+        "label": 1,
+        "kind": "loose_paraphrase",
+        "support": 0.08
+      }
+    ]
+  },
+  "e2e": {
+    "accuracy": {
+      "dev": 0.7916666666666666,
+      "test": 0.75
+    },
+    "ms_per_question": 4.029160291667703,
+    "failures": [
+      {
+        "id": 4,
+        "q": "Were you ever a TA?",
+        "ok": false,
+        "answer": "The resume doesn't seem to cover that.",
+        "grounding": 1.0
+      },
+      {
+        "id": 14,
+        "q": "How much data do your ETL jobs process?",
+        "ok": false,
+        "answer": "Data Scientist at Quillpad Analytics (2021-07 to 2023-01). [c2]\nTrained a gradient-boosted churn model for a telecom client that lifted retention campaign ROI by 18%. [c2]\nBuilt the company's first A/B testing dashboard in Streamlit, replacing a weekly Excel report. [c2]",
+        "grounding": 1.0
+      },
+      {
+        "id": 16,
+        "q": "What F1 did you get on code-mixed sentiment?",
+        "ok": false,
+        "answer": "Paper on code-mixed sentiment accepted at the ICON 2021 student workshop. [c9]\nStudied code-mixed Bengali-English sentiment classification under Prof. A. Mitra. [c3]",
+        "grounding": 1.0
+      },
+      {
+        "id": 21,
+        "q": "Have you spoken at any conferences or meetups?",
+        "ok": false,
+        "answer": "The resume doesn't seem to cover that.",
+        "grounding": 1.0
+      },
+      {
+        "id": 27,
+        "q": "Do you have cloud experience?",
+        "ok": false,
+        "answer": "ML engineer with about five years of industry experience building search, ranking and document understanding systems. Most of my recent work is on retrieval-augmented generation for clinical documents and on making LLM answers verifiable. [c0]\nExperience: Research Intern at Indian Statistical Institute (2021-01 to 2021-08). [c3]\nExperience: Data Scientist at Quillpad Analytics (2021-07 to 2023-01). [c2]",
+        "grounding": 1.0
+      },
+      {
+        "id": 30,
+        "q": "Do you have any publications?",
+        "ok": false,
+        "answer": "The resume doesn't seem to cover that.",
+        "grounding": 1.0
+      },
+      {
+        "id": 33,
+        "q": "Which city are you in?",
+        "ok": false,
+        "answer": "The resume doesn't seem to cover that.",
+        "grounding": 1.0
+      },
+      {
+        "id": 35,
+        "q": "What are you focused on these days?",
+        "ok": false,
+        "answer": "The resume doesn't seem to cover that.",
+        "grounding": 1.0
+      },
+      {
+        "id": 36,
+        "q": "Where did you work before Lumen?",
+        "ok": false,
+        "answer": "Machine Learning Engineer at Lumen Health (2023-02 to Present). [c1]\nCut hallucinated medication names by 41% by adding a citation check before answers are shown. [c1]\nBuilt a retrieval-augmented QA service over 1.2M discharge summaries, used daily by about 300 clinicians. [c1]",
+        "grounding": 1.0
+      },
+      {
+        "id": 38,
+        "q": "What database did you use at Lumen Health?",
+        "ok": false,
+        "answer": "Machine Learning Engineer at Lumen Health (2023-02 to Present). [c1]\nBuilt a retrieval-augmented QA service over 1.2M discharge summaries, used daily by about 300 clinicians. [c1]\nCut hallucinated medication names by 41% by adding a citation check before answers are shown. [c1]",
+        "grounding": 1.0
+      },
+      {
+        "id": 43,
+        "q": "What frontend framework did you use in PaperTrail?",
+        "ok": false,
+        "answer": "Open-source tool that answers questions over a folder of PDFs and highlights the exact sentence each claim came from. [c4]\nAbout 900 GitHub stars. [c4]\nFeatured in a PyData Bengaluru talk in 2024. [c4]",
+        "grounding": 1.0
+      }
+    ]
+  }
+}

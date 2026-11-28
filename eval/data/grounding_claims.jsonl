@@ -1,0 +1,52 @@
+{"id": 1, "evidence": ["Lumen Health"], "claim": "I built a retrieval-augmented QA service over 1.2M discharge summaries that about 300 clinicians use every day.", "label": 1, "kind": "close_paraphrase"}
+{"id": 2, "evidence": ["Lumen Health"], "claim": "I built a retrieval-augmented QA service over 2M discharge summaries used by about 300 clinicians.", "label": 0, "kind": "number_swap"}
+{"id": 3, "evidence": ["Lumen Health"], "claim": "Adding a citation check reduced hallucinated medication names by 41%.", "label": 1, "kind": "close_paraphrase"}
+{"id": 4, "evidence": ["Lumen Health"], "claim": "Adding a citation check reduced hallucinated medication names by 14%.", "label": 0, "kind": "number_swap"}
+{"id": 5, "evidence": ["Lumen Health"], "claim": "I brought p95 latency down from 1.8s to 420ms by moving embedding inference to a batched GPU worker.", "label": 1, "kind": "close_paraphrase"}
+{"id": 6, "evidence": ["Lumen Health"], "claim": "I brought p95 latency down from 1.8s to 120ms by moving embedding inference to a batched GPU worker.", "label": 0, "kind": "number_swap"}
+{"id": 7, "evidence": ["Lumen Health"], "claim": "I mentored two junior engineers and ran the weekly paper reading group.", "label": 1, "kind": "close_paraphrase"}
+{"id": 8, "evidence": ["Lumen Health"], "claim": "I managed a team of eight engineers and owned the hiring pipeline.", "label": 0, "kind": "fabricated"}
+{"id": 9, "evidence": ["Lumen Health"], "claim": "At Lumen Health I work mainly with Python, PyTorch and Hugging Face, deployed with Docker and Kubernetes on AWS.", "label": 1, "kind": "close_paraphrase"}
+{"id": 10, "evidence": ["Lumen Health"], "claim": "At Lumen Health I deploy models with Docker and Kubernetes on Google Cloud.", "label": 0, "kind": "entity_swap"}
+{"id": 11, "evidence": ["Quillpad Analytics"], "claim": "I trained a gradient-boosted churn model for a telecom client which lifted retention campaign ROI by 18%.", "label": 1, "kind": "close_paraphrase"}
+{"id": 12, "evidence": ["Quillpad Analytics"], "claim": "I trained a deep neural churn model for a banking client which lifted retention ROI by 18%.", "label": 0, "kind": "entity_swap"}
+{"id": 13, "evidence": ["Quillpad Analytics"], "claim": "I built the company's first A/B testing dashboard in Streamlit, replacing a weekly Excel report.", "label": 1, "kind": "verbatim"}
+{"id": 14, "evidence": ["Quillpad Analytics"], "claim": "I built the company's first A/B testing dashboard in Tableau, replacing a weekly Excel report.", "label": 0, "kind": "entity_swap"}
+{"id": 15, "evidence": ["Quillpad Analytics"], "claim": "My Airflow pipelines ingested roughly 40GB of call-centre logs each day.", "label": 1, "kind": "close_paraphrase"}
+{"id": 16, "evidence": ["Quillpad Analytics"], "claim": "My Airflow pipelines ingested roughly 400GB of call-centre logs each day.", "label": 0, "kind": "number_swap"}
+{"id": 17, "evidence": ["Quillpad Analytics"], "claim": "I was a data scientist at Quillpad Analytics in Pune from 2021 until early 2023.", "label": 1, "kind": "loose_paraphrase"}
+{"id": 18, "evidence": ["Quillpad Analytics"], "claim": "I was a senior data scientist at Quillpad Analytics in Mumbai from 2019.", "label": 0, "kind": "entity_swap"}
+{"id": 19, "evidence": ["Indian Statistical Institute"], "claim": "During my research internship I fine-tuned multilingual BERT and reached 0.81 macro-F1.", "label": 1, "kind": "close_paraphrase"}
+{"id": 20, "evidence": ["Indian Statistical Institute"], "claim": "During my research internship I fine-tuned multilingual BERT and reached 0.91 macro-F1.", "label": 0, "kind": "number_swap"}
+{"id": 21, "evidence": ["Indian Statistical Institute"], "claim": "The lexicon baseline only managed 0.72, so the fine-tuned model was a clear improvement.", "label": 1, "kind": "loose_paraphrase"}
+{"id": 22, "evidence": ["Indian Statistical Institute"], "claim": "I studied code-mixed Bengali-English sentiment under Prof. A. Mitra.", "label": 1, "kind": "close_paraphrase"}
+{"id": 23, "evidence": ["Indian Statistical Institute"], "claim": "I studied Hindi-English hate speech detection under Prof. R. Bose.", "label": 0, "kind": "entity_swap"}
+{"id": 24, "evidence": ["Indian Statistical Institute"], "claim": "The internship work was later deployed in production at a social media company.", "label": 0, "kind": "fabricated"}
+{"id": 25, "evidence": ["PaperTrail"], "claim": "PaperTrail answers questions over a folder of PDFs and highlights the sentence each claim came from.", "label": 1, "kind": "close_paraphrase"}
+{"id": 26, "evidence": ["PaperTrail"], "claim": "PaperTrail has about 900 GitHub stars and was featured in a PyData Bengaluru talk.", "label": 1, "kind": "close_paraphrase"}
+{"id": 27, "evidence": ["PaperTrail"], "claim": "PaperTrail has about 9000 GitHub stars and was featured at NeurIPS.", "label": 0, "kind": "number_swap"}
+{"id": 28, "evidence": ["PaperTrail"], "claim": "PaperTrail is built with Python, LangChain and FAISS, with a React frontend.", "label": 1, "kind": "close_paraphrase"}
+{"id": 29, "evidence": ["PaperTrail"], "claim": "PaperTrail uses Pinecone as its vector store and a Vue frontend.", "label": 0, "kind": "entity_swap"}
+{"id": 30, "evidence": ["Bangla-NER"], "claim": "Bangla-NER does named entity recognition on Bengali news, trained with weak supervision from Wikipedia links.", "label": 1, "kind": "close_paraphrase"}
+{"id": 31, "evidence": ["Bangla-NER"], "claim": "As part of Bangla-NER I released a 25k sentence silver-standard dataset.", "label": 1, "kind": "close_paraphrase"}
+{"id": 32, "evidence": ["Bangla-NER"], "claim": "As part of Bangla-NER I released a 250k sentence gold-standard dataset.", "label": 0, "kind": "number_swap"}
+{"id": 33, "evidence": ["Shift Planner"], "claim": "Shift Planner is a constraint solver that builds nurse rosters for a 120 bed hospital.", "label": 1, "kind": "close_paraphrase"}
+{"id": 34, "evidence": ["Shift Planner"], "claim": "Shift Planner is now used by five hospitals across Karnataka.", "label": 0, "kind": "fabricated"}
+{"id": 35, "evidence": ["Jadavpur University"], "claim": "I did a B.E. in Computer Science and Engineering at Jadavpur University with a CGPA of 8.9.", "label": 1, "kind": "close_paraphrase"}
+{"id": 36, "evidence": ["Jadavpur University"], "claim": "I did a B.E. in Computer Science and Engineering at Jadavpur University with a CGPA of 9.4.", "label": 0, "kind": "number_swap"}
+{"id": 37, "evidence": ["Jadavpur University"], "claim": "My thesis was on weak supervision for low-resource NER.", "label": 1, "kind": "close_paraphrase"}
+{"id": 38, "evidence": ["Jadavpur University"], "claim": "My thesis was on reinforcement learning for robot navigation.", "label": 0, "kind": "fabricated"}
+{"id": 39, "evidence": ["Jadavpur University"], "claim": "I graduated from IIT Kharagpur in 2021.", "label": 0, "kind": "entity_swap"}
+{"id": 40, "evidence": ["Smart India Hackathon"], "claim": "I came second in the healthcare track of Smart India Hackathon 2020.", "label": 1, "kind": "close_paraphrase"}
+{"id": 41, "evidence": ["Smart India Hackathon"], "claim": "I won first place at Smart India Hackathon 2020.", "label": 0, "kind": "overclaim"}
+{"id": 42, "evidence": ["Smart India Hackathon"], "claim": "I hold the AWS Certified Machine Learning Specialty certification, earned in 2023.", "label": 1, "kind": "close_paraphrase"}
+{"id": 43, "evidence": ["Smart India Hackathon"], "claim": "I also hold the Google Professional ML Engineer certification.", "label": 0, "kind": "fabricated"}
+{"id": 44, "evidence": ["Smart India Hackathon"], "claim": "My paper on code-mixed sentiment was published in the main track of ACL 2021.", "label": 0, "kind": "overclaim"}
+{"id": 45, "evidence": ["Python, SQL, JavaScript"], "claim": "I'm comfortable in Python, SQL, JavaScript and C++.", "label": 1, "kind": "close_paraphrase"}
+{"id": 46, "evidence": ["Python, SQL, JavaScript"], "claim": "I'm comfortable in Python, Go, Rust and Scala.", "label": 0, "kind": "entity_swap"}
+{"id": 47, "evidence": ["Python, SQL, JavaScript"], "claim": "On the infrastructure side I have used Docker, Kubernetes and AWS, and I build APIs with FastAPI.", "label": 1, "kind": "loose_paraphrase"}
+{"id": 48, "evidence": ["Summary: Riya Sen"], "claim": "Lately most of my work has been retrieval-augmented generation for clinical documents and making LLM answers verifiable.", "label": 1, "kind": "close_paraphrase"}
+{"id": 49, "evidence": ["Summary: Riya Sen"], "claim": "I have more than ten years of experience leading ML teams at FAANG companies.", "label": 0, "kind": "fabricated"}
+{"id": 50, "evidence": ["Lumen Health"], "claim": "My team's work there saved the hospital roughly two crore rupees a year.", "label": 0, "kind": "fabricated"}
+{"id": 51, "evidence": ["Lumen Health"], "claim": "A big part of the job was making the assistant fast enough for clinicians, which meant getting embeddings onto GPUs.", "label": 1, "kind": "loose_paraphrase"}
+{"id": 52, "evidence": ["Quillpad Analytics"], "claim": "Before that, at Quillpad, I mostly did classic tabular ML and data engineering for clients.", "label": 1, "kind": "loose_paraphrase"}
