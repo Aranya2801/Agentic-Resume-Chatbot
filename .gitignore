@@ -12,13 +12,11 @@ venv/
 .env
 .env.local
 
-# Data (sensitive — use own resume)
-data/vector_store/
-data/conversations/
+# Data - your real resume stays local, only the sample is committed
+data/index/
+data/resume/*
+!data/resume/sample_resume.json
 logs/
-
-# Keep example resume
-!data/resume/my_resume.json
 
 # Model artifacts
 *.pth
@@ -42,3 +40,4 @@ Thumbs.db
 htmlcov/
 coverage.xml
 .pytest_cache/
+.ruff_cache/

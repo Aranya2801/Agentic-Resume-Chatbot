@@ -1,27 +1,20 @@
-version: "3.9"
-
 services:
   api:
-    build: { context: ., dockerfile: Dockerfile }
-    container_name: resume_api
+    build: .
     ports: ["8000:8000"]
-    volumes:
-      - ./data:/app/data
-      - ./logs:/app/logs
     env_file: .env
+    volumes:
+      - ./data/resume:/app/data/resume:ro
     restart: unless-stopped
-    healthcheck:
-      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
-      interval: 30s
-      timeout: 10s
-      retries: 3
 
   ui:
-    build: { context: ., dockerfile: Dockerfile }
-    container_name: resume_ui
+    build: .
     command: streamlit run src/ui/streamlit_app.py --server.port=8501 --server.address=0.0.0.0 --server.headless=true
     ports: ["8501:8501"]
-    volumes: ["./data:/app/data"]
     env_file: .env
+    environment:
+      API_URL: http://api:8000
+    healthcheck:
+      disable: true
     depends_on: [api]
     restart: unless-stopped

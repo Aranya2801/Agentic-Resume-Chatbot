@@ -138,9 +138,9 @@
 
     <!-- Tool call indicator -->
     <rect x="0" y="136" width="170" height="44" rx="6" fill="#0D1117" stroke="#6E40C9" stroke-width="1"/>
-    <text x="8" y="151" font-size="9" fill="#BC8CFF">⚙️ Tool: search_resume_vector_db</text>
-    <text x="8" y="165" font-size="9" fill="#3FB950">✓ Retrieved 3 relevant chunks</text>
-    <text x="8" y="176" font-size="9" fill="#8B949E">Confidence: 0.94</text>
+    <text x="8" y="151" font-size="9" fill="#BC8CFF">⚙️ retrieve → generate → verify</text>
+    <text x="8" y="165" font-size="9" fill="#3FB950">✓ cited: [c1] [c3]</text>
+    <text x="8" y="176" font-size="9" fill="#8B949E">grounded: 3/3 sentences</text>
   </g>
 
   <!-- Bottom line -->
