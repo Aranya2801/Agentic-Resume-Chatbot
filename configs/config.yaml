@@ -1,0 +1,26 @@
+# Defaults. Env vars override the llm block (LLM_PROVIDER, LLM_MODEL) and the
+# resume path (RESUME_PATH), see .env.example.
+
+resume_path: data/resume/sample_resume.json
+index_path: data/index/index.json
+
+llm:
+  provider: none        # none = extractive answers, no API key needed
+  model: null
+  temperature: 0.1
+
+retrieval:
+  kind: hybrid          # bm25 | tfidf | dense | hybrid
+  route: true           # section-cue prior, see src/retrieval/routing.py
+  top_k: 4
+  dense_model: null     # e.g. sentence-transformers/all-MiniLM-L6-v2
+
+agent:
+  grounding_threshold: 0.4   # middle of the flat region on the dev sweep (eval/results)
+  max_retries: 1        # re-retrieve + regenerate when the answer isn't grounded
+  drop_unsupported: true
+  history_turns: 4
+
+api:
+  host: 0.0.0.0
+  port: 8000
